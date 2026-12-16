@@ -34,6 +34,11 @@ A curated list of IoT Projects. Everyone can contribute here!
  - [Serverless IoT with Particle and Amazon Web Services](https://mike.lapidak.is/thoughts/serverless-iot-with-particle-and-aws)
      - Keyword: AWS, Serverless, Particle Photon, Lambda, DynamoDB
      - Devices: Particle Photon
+- [stm32-smart-water-quality-monitor](https://github.com/Thanksgiver233/stm32-smart-water-quality-monitor) - STM32F103 + ESP8266 4-parameter water quality monitor (temperature/turbidity/pH/TDS) with EasyEDA PCB, Keil firmware and bench-test data. MIT.
+     - Keyword: STM32F103, ESP8266, water quality, temperature, turbidity, pH, TDS
+     - Devices: STM32F103, ESP8266
+  
+   
 
 ## Cloud Services
 
